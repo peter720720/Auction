@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="black">
+        <div class="header">
+            <div class="logo">
+                <a href="">
+                    <img src="./img/auction1.png" alt="">
+                </a>
+            </div>
+
+            <div class="image">
+                <img src="./img/nigeria flag.png" alt="">
+                <i class="fa-solid fa-caret-down"></i>
+            </div>
+            <nav>
+                <div class="drop">
+                    <img src="./img/nigeria flag.png" alt="">
+                    <img src="./img/spain.png" alt="">
+                    <img src="./img/chines.png" alt="">
+                </div>
+            </nav>
+            <div class="request">
+                <a href="">
+                    <button>Request A Call Back</button>
+                </a>
+            </div>
+        </div>
+        <div id="main-text">
+            <h2>How are you</h2>
+        </div>
+    </div>
+
+    <form action="">
+        <div class="mark">
+            <i class="fa-solid fa-xmark"></i>
+            <i class="fa-thin fa-xmark"></i>
+        </div>
+        <h1>Login to My Profile</h1>
+        <div class="input-group">
+            <label for="email">E-MAIL</label>
+            <input type="text">
+
+            <label for="password">Password</label>
+            <input type="password">
+
+            <div class="check">
+                <input type="checkbox">
+                <p>Remember me</p>
+            </div>
+        </div>
+        <div class="link">
+            <a href="">Forget your password?</a>
+        </div>
+
+        <div class="logBtn">
+            <button>Log In</button>
+        </div>
+
+        <div class="acc">
+            <p>Do not have an account? <a href="">Register</a></p>
+        </div>
+    </form>
+    <div class="butt">
+        <button data-i18n="buttonText">button</button>
+    </div>
+    <!-- Simple checkbox verification modal (shown on first load) -->
+    <div id="captcha-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="captcha-title">
+        <div class="modal-content">
+            <h3 id="captcha-title" data-i18n="modalTitle">Human verification</h3>
+            <p id="captcha-instructions" data-i18n="modalInstructions">Please click the box to confirm you are human.
+            </p>
+            <label class="checkbox-label">
+                <input id="captcha-checkbox" type="checkbox" aria-label="I am not a robot">
+                <span data-i18n="modalCheckbox">I am not a robot</span>
+            </label>
+            <div class="modal-actions">
+                <button id="captcha-verify" data-i18n="modalVerify" disabled>Verify</button>
+            </div>
+            <p id="captcha-message" class="hidden" aria-live="polite"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
